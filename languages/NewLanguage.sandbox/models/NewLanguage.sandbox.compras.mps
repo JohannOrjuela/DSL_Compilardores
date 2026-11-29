@@ -597,5 +597,60 @@
       </node>
     </node>
   </node>
+  <node concept="2mlOQO" id="6Fle6ZWz3CO">
+    <property role="TrG5h" value="CiclosSinFinal" />
+    <ref role="2mlOTf" node="6Fle6ZWz3CP" resolve="EnRevision" />
+    <node concept="2mlOTT" id="6Fle6ZWz3CP" role="2mlOTO">
+      <property role="TrG5h" value="EnRevision" />
+      <property role="2mlwjB" value="6Fle6ZWwNM1/Initial" />
+    </node>
+    <node concept="2mlOTT" id="6Fle6ZWz3CQ" role="2mlOTO">
+      <property role="TrG5h" value="EnCorrecion" />
+      <property role="2mlwjB" value="6Fle6ZWwNM4/Normal" />
+    </node>
+    <node concept="2mlOTT" id="6Fle6ZWz3CR" role="2mlOTO">
+      <property role="TrG5h" value="Aprobada" />
+      <property role="2mlwjB" value="6Fle6ZWwNM6/Final" />
+    </node>
+    <node concept="2mlOTa" id="6Fle6ZWz3CS" role="2mlOT4">
+      <property role="TrG5h" value="Devolver" />
+      <ref role="2mlOT6" node="6Fle6ZWz3CP" resolve="EnRevision" />
+      <ref role="2mlOT5" node="6Fle6ZWz3CQ" resolve="EnCorrecion" />
+      <ref role="2mlOTu" node="6Fle6ZWz3CT" resolve="pedirCorrecion" />
+    </node>
+    <node concept="2mlOTa" id="6Fle6ZWz3CV" role="2mlOT4">
+      <property role="TrG5h" value="VolverARevisar" />
+      <ref role="2mlOT6" node="6Fle6ZWz3CQ" resolve="EnCorrecion" />
+      <ref role="2mlOT5" node="6Fle6ZWz3CP" resolve="EnRevision" />
+      <ref role="2mlOTu" node="6Fle6ZWz3CU" resolve="Reenviar" />
+    </node>
+    <node concept="2mlOT2" id="6Fle6ZWz3CT" role="2mlOT0">
+      <property role="TrG5h" value="pedirCorrecion" />
+    </node>
+    <node concept="2mlOT2" id="6Fle6ZWz3CU" role="2mlOT0">
+      <property role="TrG5h" value="Reenviar" />
+    </node>
+  </node>
+  <node concept="2mlOQO" id="6Fle6ZWB720">
+    <property role="TrG5h" value="InicioIncorrecto" />
+    <ref role="2mlOTf" node="6Fle6ZWB721" resolve="Pendiente" />
+    <node concept="2mlOT2" id="6Fle6ZWB723" role="2mlOT0">
+      <property role="TrG5h" value="Completar" />
+    </node>
+    <node concept="2mlOTT" id="6Fle6ZWB721" role="2mlOTO">
+      <property role="TrG5h" value="Pendiente" />
+      <property role="2mlwjB" value="6Fle6ZWwNM4/Normal" />
+    </node>
+    <node concept="2mlOTT" id="6Fle6ZWB722" role="2mlOTO">
+      <property role="TrG5h" value="Completada" />
+      <property role="2mlwjB" value="6Fle6ZWwNM6/Final" />
+    </node>
+    <node concept="2mlOTa" id="6Fle6ZWB724" role="2mlOT4">
+      <property role="TrG5h" value="CompletarSolicitud" />
+      <ref role="2mlOT6" node="6Fle6ZWB721" resolve="Pendiente" />
+      <ref role="2mlOT5" node="6Fle6ZWB722" resolve="Completada" />
+      <ref role="2mlOTu" node="6Fle6ZWB723" resolve="Completar" />
+    </node>
+  </node>
 </model>
 
